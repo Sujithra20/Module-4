@@ -11,8 +11,18 @@ To write a Python program that merges **two dictionaries** and combines their ke
 
 ## 🧾 Program
 
-Add code here
+dict1 = {'a': 10, 'b': 20}
 
+dict2 = {'c': 30, 'd': 40}
+
+def merge():
+
+    dict3 = {**dict1, **dict2}
+
+    return dict3
+
+print("Merged Dictionary:", merge())
 ## Output
-
+Merged Dictionary: {'a': 10, 'b': 20, 'c': 30, 'd': 40}
 ## Result
+The program successfully merges two dictionaries using the ** unpacking operator into a single dictionary.
